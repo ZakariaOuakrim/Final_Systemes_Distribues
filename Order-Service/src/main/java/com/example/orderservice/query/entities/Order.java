@@ -1,12 +1,12 @@
 package com.example.orderservice.query.entities;
 
 import com.example.orderservice.commenApi.enums.OrderStatus;
-import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import javax.persistence.*;
 import java.time.Instant;
 import java.util.List;
 
