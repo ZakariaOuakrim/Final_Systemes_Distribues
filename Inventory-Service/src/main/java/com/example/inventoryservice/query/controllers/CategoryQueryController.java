@@ -4,6 +4,8 @@ package com.example.inventoryservice.query.controllers;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
+import com.example.inventoryservice.query.queries.GetAllCategoriesQuery;
+import com.example.inventoryservice.query.queries.GetCategoryByIdQuery;
 import lombok.AllArgsConstructor;
 import com.example.inventoryservice.query.entities.Category;
 

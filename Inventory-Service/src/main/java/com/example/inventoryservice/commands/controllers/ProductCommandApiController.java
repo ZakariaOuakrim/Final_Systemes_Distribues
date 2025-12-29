@@ -1,11 +1,12 @@
-package com.example.inventoryservice.commenApi.commands;
+package com.example.inventoryservice.commands.controllers;
 
+import com.example.inventoryservice.commenApi.commands.CreateProductCommand;
+import com.example.inventoryservice.commenApi.commands.UpdateProductQuantityCommand;
+import com.example.inventoryservice.commenApi.commands.UpdateProductStatusCommand;
 import com.example.inventoryservice.commenApi.dto.CreateProductDTO;
 import com.example.inventoryservice.commenApi.dto.UpdateProductQuantityDTO;
 import com.example.inventoryservice.commenApi.dto.UpdateProductStatusDTO;
 import lombok.AllArgsConstructor;
-
-
 import org.axonframework.commandhandling.gateway.CommandGateway;
 import org.axonframework.eventsourcing.eventstore.EventStore;
 import org.springframework.http.ResponseEntity;
@@ -18,7 +19,7 @@ import java.util.stream.Stream;
 @RestController
 @RequestMapping("/commands/product")
 @AllArgsConstructor
-public class ProductCommandController {
+public class ProductCommandApiController {
 
     private CommandGateway commandGateway;
     private EventStore eventStore;

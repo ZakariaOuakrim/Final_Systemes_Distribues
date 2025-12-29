@@ -17,7 +17,7 @@ import java.util.stream.Stream;
 @RestController
 @RequestMapping("/commands/category")
 @AllArgsConstructor
-public class CategoryCommandController {
+public class CategoryCommandApiController {
 
     private CommandGateway commandGateway;
     private EventStore eventStore;

@@ -1,6 +1,9 @@
 package com.example.inventoryservice.query.controllers;
 
 
+import com.example.inventoryservice.query.queries.GetAllProductsQuery;
+import com.example.inventoryservice.query.queries.GetProductByIdQuery;
+import com.example.inventoryservice.query.queries.GetProductsByCategoryQuery;
 import lombok.AllArgsConstructor;
 import com.example.inventoryservice.query.entities.Product;
 

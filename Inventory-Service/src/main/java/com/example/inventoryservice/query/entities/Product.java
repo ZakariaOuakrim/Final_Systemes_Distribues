@@ -1,5 +1,6 @@
 package com.example.inventoryservice.query.entities;
 
+import com.example.inventoryservice.query.enums.ProductStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
